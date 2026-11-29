@@ -51,6 +51,6 @@ python main.py
 ## Mappaszerkezet
 
 - `main.py` – A végleges, univerzális feldolgozó szkript.
-- `tesztmodellek/` – A validáláshoz használt 9 db eltérő geometriájú 3D modell.
+- `bemenet/` – A validáláshoz használt 9 db eltérő geometriájú 3D modell.
 - `Jegyzokonyv.xlsx` – Az automatikusan generált mérési jegyzőkönyv.
 - `prototipusok/` – A korábbi mérföldkövek (Stanford Bunny, Váza) fejlesztési fázisai archiválási céllal.
