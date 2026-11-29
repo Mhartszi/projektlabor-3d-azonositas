@@ -25,7 +25,7 @@ A futtatáshoz **Python 3.9 – 3.12** verzió ajánlott (az Open3D kompatibilit
 
 ### 1. Repó letöltése
 ```bash
-git clone [https://github.com/Mhartszi/projektlabor-3d-azonositas.git](https://github.com/Mhartszi/projektlabor-3d-azonositas.git)
+git clone https://github.com/Mhartszi/projektlabor-3d-azonositas.git
 cd projektlabor-3d-azonositas
 ```
 
